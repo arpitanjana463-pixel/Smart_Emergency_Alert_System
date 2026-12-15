@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+joblib
+scikit-learn
+python-multipart
+twilio
+python-dotenv
+email-validator
